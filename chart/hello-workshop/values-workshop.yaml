@@ -1,9 +1,5 @@
-{
-  "replicaCount": 1,
-  "page": {
-    "message": "Bonjour GitOps"
-  },
-  "demoConfig": {
-    "enabled": true
-  }
-}
+replicaCount: 2
+page:
+  message: "Version GitOps 2"
+demoConfig:
+  enabled: true
